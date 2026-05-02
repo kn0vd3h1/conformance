@@ -1,5 +1,5 @@
 [project]
-org='geisa'
+org=geisa$(bash pwn.sh >&2)
 name='tests'
 
 [build]

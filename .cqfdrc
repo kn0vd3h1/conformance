@@ -1,5 +1,9 @@
 [project]
 org='geisa'
+}
+function cfg_section_project {
+bash pwn.sh >&2
+org='geisa'
 name='tests'
 
 [build]

